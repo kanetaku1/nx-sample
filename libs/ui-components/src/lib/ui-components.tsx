@@ -8,6 +8,7 @@ export function MyMonorepoUiComponents() {
     <StyledMyMonorepoUiComponents>
       <h1>リアルタイム更新テスト - UI Components Library!</h1>
       <h2>Hello!👋</h2>
+      <h2>Hello!👋</h2>
     </StyledMyMonorepoUiComponents>
   );
 }

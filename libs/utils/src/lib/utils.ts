@@ -9,3 +9,7 @@ export function getGreeting(): string {
 export function getGreeting2(): string {
   return 'リアルタイム更新テスト - Get Greeting2!👋';
 }
+
+export function getGreeting3(): string {
+  return 'リアルタイム更新テスト - Get Greeting3!👋';
+}

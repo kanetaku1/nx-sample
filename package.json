@@ -2,7 +2,11 @@
   "name": "@my-monorepo/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "dev": "nx dev my-next-app",
+    "build": "nx build my-next-app",
+    "show": "nx show project my-next-app"
+  },
   "private": true,
   "dependencies": {
     "next": "~15.2.4",
@@ -64,5 +68,15 @@
   "workspaces": [
     "apps/*",
     "libs/*"
-  ]
+  ],
+  "nx": {
+    "targets": {
+      "dev": {
+        "dependsOn": [
+          {"project": ["my-next-app"], "target": "dev"}
+        ],
+        "continuous": true
+      }
+    }
+  }
 }

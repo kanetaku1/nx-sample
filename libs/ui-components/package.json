@@ -15,5 +15,12 @@
   },
   "files": [
     "dist"
-  ]
+  ],
+  "nx": {
+    "targets": {
+      "dev": {
+        "continuous": true
+      }
+    }
+  }
 }
