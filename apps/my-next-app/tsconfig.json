@@ -6,7 +6,11 @@
     "emitDeclarationOnly": false,
     "esModuleInterop": true,
     "resolveJsonModule": true,
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "allowSyntheticDefaultImports": true,
     "forceConsistentCasingInFileNames": true,
@@ -17,20 +21,26 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": [
+        "./*"
+      ]
     },
-    "types": ["jest", "node"],
+    "types": [
+      "jest",
+      "node"
+    ],
     "outDir": "dist",
-    "rootDir": "."
+    "rootDir": "./"
   },
   "include": [
-    "app/**/*.ts",
-    "app/**/*.tsx",
+    "../../dist/apps/my-next-app/.next/types/**/*.ts",
+    ".next/types/**/*.ts",
     "app/**/*.js",
     "app/**/*.jsx",
-    "../../apps/my-monorepo/.next/types/**/*.ts",
-    "../../dist/apps/my-monorepo/.next/types/**/*.ts",
-    "next-env.d.ts"
+    "app/**/*.ts",
+    "app/**/*.tsx",
+    "next-env.d.ts",
+    "../../apps/my-next-app/.next/types/**/*.ts"
   ],
   "exclude": [
     "out-tsc",
@@ -45,5 +55,13 @@
     "eslint.config.js",
     "eslint.config.cjs",
     "eslint.config.mjs"
+  ],
+  "references": [
+    {
+      "path": "../../libs/ui-components"
+    },
+    {
+      "path": "../../libs/utils"
+    }
   ]
 }

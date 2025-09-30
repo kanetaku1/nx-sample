@@ -4,7 +4,13 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/my-monorepo"
+      "path": "./apps/my-next-app"
+    },
+    {
+      "path": "./libs/utils"
+    },
+    {
+      "path": "./libs/ui-components"
     }
   ]
 }

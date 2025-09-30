@@ -6,13 +6,13 @@ const createJestConfig = nextJest({
 });
 
 const config: Config = {
-  displayName: '@my-monorepo/my-monorepo',
+  displayName: '@my-monorepo/my-next-app',
   preset: '../../jest.preset.js',
   transform: {
     '^(?!.*\\.(js|jsx|ts|tsx|css|json)$)': '@nx/react/plugins/jest',
   },
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx'],
-  coverageDirectory: '../../coverage/apps/my-monorepo',
+  coverageDirectory: '../../coverage/apps/my-next-app',
   testEnvironment: 'jsdom',
 };
 
